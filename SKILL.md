@@ -36,6 +36,17 @@ stop by stop, while the world folds up around it. You write the code yourself on
 - Static files, relative paths, libraries pinned from a CDN, no storage. Keep Papertrails' licence and a visible
   credit line "paper engine: Papertrails by xikhar".
 
+## The bar: beautiful art, real movement
+
+No low-effort frame anywhere. Every still must look like crafted paper art, and every motion must feel real:
+- **Vehicles are solid paper models**, readable from every angle, never a flat cutout that vanishes edge-on.
+- **Grounded:** both axles sit on the road surface and the body takes the true slope; wheels turn with distance
+  travelled. Nothing floats, slides or hovers.
+- **Motion comes from the drive, never from a clock:** the body rolls out in bends, dips on braking, rides small
+  bumps, and goes still when the car stops. A plane rolls, lifts off, banks into turns and settles on landing.
+- **Speed is believable:** slower up climbs, easing in and out of stops, no teleports or sudden spins.
+- **Sight line stays open:** anything between the camera and the traveller folds down.
+
 ## How the scene is built
 
 - The traveller is the hero: always readable, the camera trails it and runs ahead into what comes next.
@@ -57,6 +68,8 @@ the moments that make each place unmistakable and alive. Go further than this li
 - **Bare ground:** reads unfinished. Fill with small cards in layers.
 - **Hills that don't rise:** a zigzag line on flat ground isn't a mountain road. Raise the land; stack the bends.
 - **Wrong-place pieces:** every building, plant and animal must belong to the place it stands in.
+- **Floating, hiding car:** a flat side-view sprite vanished at every hairpin, a time-based wobble made it hover,
+  and hill scenery stood between it and the camera. Solid model, wheels on the road, sight line kept clear.
 - **Tiny vehicle, empty sky:** the plane is about a quarter of the phone width, with land below it.
 - **Clutter at arrivals:** keep the foreground clear when a place is revealed.
 - **Booking-site creep:** prices, tips and day lists on screen kill the magic.
