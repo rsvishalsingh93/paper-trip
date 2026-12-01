@@ -7,4 +7,6 @@ each agent writes its own.
 - `art/` — art sheets (4 x 3 grids), their item lists and the style reference.
 - `examples/` — stills of a finished trip: the look to hit.
 
+Credits: [NOTICE.md](NOTICE.md). Licence: MIT.
+
 Install for Claude Code: `ln -s "$PWD" ~/.claude/skills/paper-trip`
