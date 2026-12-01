@@ -31,6 +31,12 @@ stop by stop, while the world folds up around it. You write the code yourself on
 - Phone first (390 x 844 portrait); desktop also works.
 - One small paper card. A leg shows mode, day and date, leave time and place → reach time and place, km or flight
   time. A stay shows place, nights and dates. Nothing else on screen but the title and the plan switch.
+- Just before each arrival the place's name appears big and bold, made in the world's own paper craft, never a flat
+  screen box: for example letters on paper pennants that drop one by one and swing on a thread strung over the
+  town. Nothing in the world may hide it (fold down what stands in front); it holds as you arrive, then leaves with
+  a motion of its own. Pure transit stops get none.
+- Every timed effect runs on the trip's own clock, never on CSS or wall-clock timers, so a frame-by-frame
+  recording matches what a viewer sees.
 - Plays itself on open (about 60-90 s), a tap pauses and resumes, holds on the last stop, a tap replays.
   Reduced-motion users get still frames.
 - Static files, relative paths, libraries pinned from a CDN, no storage. Keep Papertrails' licence and a visible
@@ -54,6 +60,11 @@ No low-effort frame anywhere. Every still must look like crafted paper art, and 
 - Roads follow the land. Climbs are real raised landforms; flights arc high over land and clouds.
 - Arriving is an event: the place folds up around the vehicle in a cascade, its landmark first.
 - Layers front to back: near pieces, the road and vehicle, the place, the far skyline. Dense, never bare.
+- **Every place is alive, with air and water.** Weather and season set per stretch in the trip file, true to the
+  dates: falling leaves in forests, mist and drifting leaves in hills, petals near temples, dust and haze on plains,
+  spray and wind on the coast, rain in a monsoon month, snow where it really snows. Particles drift between the
+  camera and the traveller so they read on a phone, thicker or thinner as the place changes. Water moves: a
+  waterfall pours and its pool ripples, waves break, rivers run.
 
 ## Yours to decide
 
@@ -72,6 +83,10 @@ the moments that make each place unmistakable and alive. Go further than this li
   and hill scenery stood between it and the camera. Solid model, wheels on the road, sight line kept clear.
 - **Tiny vehicle, empty sky:** the plane is about a quarter of the phone width, with land below it.
 - **Clutter at arrivals:** keep the foreground clear when a place is revealed.
+- **A still world:** no weather, no moving water, nothing in the air. It reads like a model on a shelf.
+- **A lame title card:** a flat box with the name fading in looked cheap next to the paper world.
+- **Off-screen names and invisible weather:** centre the name where the arrival camera looks; particles spread over
+  the whole world are too sparse to see. Check both in phone stills.
 - **Booking-site creep:** prices, tips and day lists on screen kill the magic.
 - **Trip baked into code:** the next trip breaks. Test with a second, small trip somewhere else.
 - **Art sheets:** one image job at a time; check each sheet before cutting it.
