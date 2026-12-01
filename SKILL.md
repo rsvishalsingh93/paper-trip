@@ -29,13 +29,16 @@ stop by stop, while the world folds up around it. You write the code yourself on
 ## Fixed format
 
 - Phone first (390 x 844 portrait); desktop also works.
-- One slim paper ticket taped under the title (two short lines). A leg shows mode, day and date, leave time and
-  place → reach time and place, km or flight time. A stay shows place, nights and dates. Nothing else on screen but
-  the title and the plan switch. The world below it stays open and full size.
-- The traveller is never under the ticket, the title or the screen edge: frame the view in the clear band below
-  them (and above any app chrome a recording must leave free, e.g. X's bottom fifth) and pan just enough to keep the
-  traveller inside it. Never shrink the world to make room. Check by numbers: project the traveller every half
-  second of the trip, in both the page and the recording layout.
+- **No info card on screen. Every fact lives on something in the world that would really carry it**, shown once at
+  the moment it matters, leaving with the world's own motion. What we did for India: a highway milestone pops up by
+  the road as the car passes (destination, km, leave → reach); the paper plane tows a banner (from → to, times) that
+  turns its face to the camera; the arrival flags end with a flag for the stay (nights, dates). Pick what belongs in
+  your place: a station board, a ferry ticket, a trail sign. Everything on them must be true.
+- Only the title and plan switch sit on the page, small; a recording drops them too (the post carries the words).
+- The traveller is never under the title or the screen edge: frame the view in the clear band (and above any app
+  chrome a recording must leave free, e.g. X's bottom fifth) and pan just enough to keep the traveller inside it;
+  in flights, leave room behind the plane for its banner. Never shrink the world to make room. Check by numbers:
+  project the traveller every half second of the trip, in both the page and the recording layout.
 - Just before each arrival the place's name appears big and bold, made in the world's own paper craft, never a flat
   screen box: for example letters on paper pennants that drop one by one and swing on a thread strung over the
   town. Nothing in the world may hide it (fold down what stands in front); it holds as you arrive, then leaves with
@@ -88,8 +91,10 @@ the moments that make each place unmistakable and alive. Go further than this li
   and hill scenery stood between it and the camera. Solid model, wheels on the road, sight line kept clear.
 - **Tiny vehicle, empty sky:** the plane is about a quarter of the phone width, with land below it.
 - **Clutter at arrivals:** keep the foreground clear when a place is revealed.
-- **Car behind the card:** a big card at the bottom hid the climb; moving it up for the video hid it worse, and
-  zooming out to make room made the art small and cheap. Slim ticket at the top, view framed below it.
+- **Any fixed card:** bottom card hid the climb, a top ticket hid the temples, a tag on a string looked like an app.
+  Zooming out to make room made the art small. Put the facts on objects in the world instead.
+- **Facts you can't read:** a banner hanging along the flight path is seen edge-on; turn it to the camera. A
+  milestone in a wide shot is a speck; scale it with the shot.
 - **A still world:** no weather, no moving water, nothing in the air. It reads like a model on a shelf.
 - **A lame title card:** a flat box with the name fading in looked cheap next to the paper world.
 - **Off-screen names and invisible weather:** centre the name where the arrival camera looks; particles spread over
