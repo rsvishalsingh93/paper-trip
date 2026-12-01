@@ -29,8 +29,13 @@ stop by stop, while the world folds up around it. You write the code yourself on
 ## Fixed format
 
 - Phone first (390 x 844 portrait); desktop also works.
-- One small paper card. A leg shows mode, day and date, leave time and place → reach time and place, km or flight
-  time. A stay shows place, nights and dates. Nothing else on screen but the title and the plan switch.
+- One slim paper ticket taped under the title (two short lines). A leg shows mode, day and date, leave time and
+  place → reach time and place, km or flight time. A stay shows place, nights and dates. Nothing else on screen but
+  the title and the plan switch. The world below it stays open and full size.
+- The traveller is never under the ticket, the title or the screen edge: frame the view in the clear band below
+  them (and above any app chrome a recording must leave free, e.g. X's bottom fifth) and pan just enough to keep the
+  traveller inside it. Never shrink the world to make room. Check by numbers: project the traveller every half
+  second of the trip, in both the page and the recording layout.
 - Just before each arrival the place's name appears big and bold, made in the world's own paper craft, never a flat
   screen box: for example letters on paper pennants that drop one by one and swing on a thread strung over the
   town. Nothing in the world may hide it (fold down what stands in front); it holds as you arrive, then leaves with
@@ -83,6 +88,8 @@ the moments that make each place unmistakable and alive. Go further than this li
   and hill scenery stood between it and the camera. Solid model, wheels on the road, sight line kept clear.
 - **Tiny vehicle, empty sky:** the plane is about a quarter of the phone width, with land below it.
 - **Clutter at arrivals:** keep the foreground clear when a place is revealed.
+- **Car behind the card:** a big card at the bottom hid the climb; moving it up for the video hid it worse, and
+  zooming out to make room made the art small and cheap. Slim ticket at the top, view framed below it.
 - **A still world:** no weather, no moving water, nothing in the air. It reads like a model on a shelf.
 - **A lame title card:** a flat box with the name fading in looked cheap next to the paper world.
 - **Off-screen names and invisible weather:** centre the name where the arrival camera looks; particles spread over
